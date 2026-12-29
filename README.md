@@ -32,5 +32,5 @@ Haritalar ve demolar depoda **yok** (başkalarının eseri); nasıl edinileceği
 (KoG dahil) bağlanması için kod yoktur ve eklenmemelidir: açık sunucuda bot kullanmak hile sayılır.
 
 ## Lisans ve atıf
-Fizik kodu DDNet/Teeworlds kodundan taşınmıştır (zlib lisansı, `THIRD_PARTY_DDNET_LICENSE.txt`). Bu depo için lisans
-henüz seçilmedi.
+Bu depo MIT lisanslıdır (`LICENSE`). Fizik kodu DDNet/Teeworlds kodundan taşınmıştır (zlib lisansı,
+`THIRD_PARTY_DDNET_LICENSE.txt`).
