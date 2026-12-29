@@ -1,0 +1,17 @@
+# derleme çıktıları (yeniden üretilir)
+__pycache__/
+*.dll
+*.so
+*.tmp
+
+# kişisel / büyük / başkasına ait veri: depoya girmez
+data/
+runs/*
+!runs/bc/
+!runs/bc/main/
+!runs/bc/main/best.pt
+!runs/ppo/
+!runs/ppo/colab/
+!runs/ppo/colab/snap_00125M.pt
+ext/
+.vscode/
