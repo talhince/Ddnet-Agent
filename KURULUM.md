@@ -45,6 +45,7 @@ python tee/tools/player.py --open     # veri gerektirir
 ## Veri
 - Demolar: [Teero888/solo_progress](https://github.com/Teero888/solo_progress) (PLAN.md Faz 1). `data/demos/raw/` altına koy.
 - Haritalar: demolardan `tee/tools/extract_maps.py` ile çıkarılır, ya da kendi `.map` dosyalarını `data/maps/raw/` altına koy.
+- `data/maps/processed/` (218 işlenmiş harita, ~2 MB) depoda hazır gelir: simülatör ve değerlendirme bununla çalışır. Oyun sunucusu için gereken `.map` dosyaları depoda YOK; demolardan çıkar ya da kendin indir.
 - Sonra PLAN.md'deki sırayla: `extract_maps.py`, `parse_demos.py`, `build_progress.py`, `build_dataset.py`.
 - DDNet kaynak kodu yalnız referans: `git clone https://github.com/ddnet/ddnet ext/ddnet` (derleme için gerekmez).
 

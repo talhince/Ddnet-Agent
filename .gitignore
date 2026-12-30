@@ -5,7 +5,10 @@ __pycache__/
 *.tmp
 
 # kişisel / büyük / başkasına ait veri: depoya girmez
-data/
+data/*
+!data/maps/
+data/maps/*
+!data/maps/processed/
 runs/*
 !runs/bc/
 !runs/bc/main/
